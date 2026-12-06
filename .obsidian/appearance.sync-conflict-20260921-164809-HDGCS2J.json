@@ -1,0 +1,15 @@
+{
+  "accentColor": "#ffdd33",
+  "theme": "obsidian",
+  "interfaceFontFamily": "",
+  "baseFontSize": 21,
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "callouts",
+    "Images position",
+    "tables",
+    "fix dash",
+    "print_pdf",
+    "callouts dark"
+  ]
+}

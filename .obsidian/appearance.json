@@ -2,7 +2,7 @@
   "accentColor": "#ffdd33",
   "theme": "obsidian",
   "interfaceFontFamily": "",
-  "baseFontSize": 21,
+  "baseFontSize": 24,
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
     "callouts",
@@ -11,5 +11,6 @@
     "fix dash",
     "print_pdf",
     "callouts dark"
-  ]
+  ],
+  "showRibbon": true
 }
